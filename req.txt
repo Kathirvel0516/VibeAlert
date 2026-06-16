@@ -1,2 +1,2 @@
-pyaudio
-wave
+sounddevice
+scipy
